@@ -19,6 +19,8 @@ She/Attack Helicopter. Netherlands ye
 
 ## links
 - {sign my ata book Pls pls} https://atabook.org.
+- - [my strawpage](https://straw.page)
+
 
 
 
