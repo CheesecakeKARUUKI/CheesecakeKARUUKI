@@ -1,4 +1,4 @@
-# cheesecake #KarmenWasHere
+# Cheesecake #KarmenWasHere
 
 She/Attack Helicopter. Netherlands ye 
 
@@ -25,7 +25,8 @@ DNI if
 
 - Links
 - ### 💌 Leave a message!
-[Sign my Guestbook on Atabook](https://cheesecakekaruuki.atabook.org)
+[Sign my Guestbook on Atabook](https://cheesecakekaruuki.atabook.org)\
+SIGN IT RIGHT NEOW
 
 
 
