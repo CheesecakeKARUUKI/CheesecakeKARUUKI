@@ -23,6 +23,11 @@ DNI if
 - Do not int, if you spam and whisper to me "but [random mili song] is from forsaken!"
 - if your a forsaken player but know the origion and does not do these, pls welcome and int.
 
+- Links
+- ### 💌 Leave a message!
+[Sign my Guestbook on Atabook](https://atabook.org)
+
+
 
 
 
