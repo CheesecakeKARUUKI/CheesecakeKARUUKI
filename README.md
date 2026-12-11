@@ -1,4 +1,26 @@
-## Hi there 👋
+# cheesecake
+
+She/Attack Helicopter. Netherlands ye 
+
+## about
+- Afk-ing on Pony Town. Heh.
+- current hyperfixations: Limbus company, library of ruina, lobotomy corp, Mihoyo/Hoyoverse
+- usually found at: Genshin Area or Project moon Area
+
+## fandoms
+- genshin impact, Z.Z.Z, HSR
+- Project moon (Limbus company, library of ruina, lobotomy corp,) 
+- etc. 
+
+## Int Rules (there are none)
+- **whisper** Whisper to me freely ! but if my name says semi afk please be prepare of late resp
+- **boop / sit next to me** Sure but wont always resp / go for it if ur comfortable !
+- **Dniuf / DNi/ Dniucf** Dniuf= i want friends to int only. Dni=usually im angry Dniucf= i only want comf from my besties.
+
+## links
+- {sign my ata book Pls pls} https://atabook.org/control/messages?gb=60087
+
+
 
 <!--
 **CheesecakeKARUUKI/CheesecakeKARUUKI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
