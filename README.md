@@ -1,4 +1,4 @@
-# cheesecake
+# cheesecake #KarmenWasHere
 
 She/Attack Helicopter. Netherlands ye 
 
@@ -17,9 +17,11 @@ She/Attack Helicopter. Netherlands ye
 - **boop / sit next to me** Sure but wont always resp / go for it if ur comfortable !
 - **Dniuf / DNi/ Dniucf** Dniuf= i want friends to int only. Dni=usually im angry Dniucf= i only want comf from my besties.
 
-## links
-- {sign my ata book Pls pls} https://atabook.org.
-- - [my strawpage](https://straw.page)
+DNI if
+- do not int, sit or even boop me if you think limbus company is copying forsaken
+- do not int if you can't handle jokes.
+- Do not int, if you spam and whisper to me "but [random mili song] is from forsaken!"
+- if your a forsaken player but know the origion and does not do these, pls welcome and int.
 
 
 
