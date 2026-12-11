@@ -18,7 +18,7 @@ She/Attack Helicopter. Netherlands ye
 - **Dniuf / DNi/ Dniucf** Dniuf= i want friends to int only. Dni=usually im angry Dniucf= i only want comf from my besties.
 
 ## links
-- {sign my ata book Pls pls} https://atabook.org/control/messages?gb=60087
+- {sign my ata book Pls pls} https://atabook.org.
 
 
 
