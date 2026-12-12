@@ -28,6 +28,9 @@ DNI if
 [Sign my Guestbook on Atabook](https://cheesecakekaruuki.atabook.org)\
 SIGN IT RIGHT NEOW
 
+Toon hun geen genade, laat ze in de hel rusten. voor degenen die anderen te schande maken door met hun vuile mond geruchten en theorieën te verspreiden.
+^------- A love letter for my crush definetly ! <3 >.<
+
 
 
 
