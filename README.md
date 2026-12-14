@@ -3,7 +3,12 @@ Links!
 [Sign my Guestbook on Atabook](https://cheesecakekaruuki.atabook.org)\
 SIGN IT RIGHT NEOW
 
-<img width="640" height="685" alt="image" src="https://github.com/user-attachments/assets/95087e24-0137-4e89-837f-51f949c4aa57" />
+<img width="640" height="685" alt="image" src="https://github.com/user-attachments/assets/95087e24-0137-4e89-837f-51f949c4aa57">
+  <div align="center">
+  <img src="YOUR_IMAGE_URL" alt="Head and Shoulders meme" width="350">
+</div>
+
+Hello ! cheesecake here. 
 
 
 
