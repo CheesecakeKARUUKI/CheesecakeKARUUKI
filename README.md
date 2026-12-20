@@ -8,7 +8,7 @@ SIGN IT RIGHT NEOW
   <img src="YOUR_IMAGE_URL" alt="Head and Shoulders meme" width="350">
 </div>
 
-Hello ! cheesecake here. 
+Hello ! cheesecake here. yes, i am just a cheesecake with limbs. i usually draw my own profile lol
 
 
 
